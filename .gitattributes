@@ -1,0 +1,5 @@
+# 统一换行，避免 Windows 上 CRLF 反复改写
+* text=auto eol=lf
+*.lua text eol=lf
+*.json text eol=lf
+*.md text eol=lf

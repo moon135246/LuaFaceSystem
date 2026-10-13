@@ -1,0 +1,8 @@
+# REFramework 运行时产物
+LuaFaceSystem/reframework/data/LUAFaceSystem/face_config.old.json
+LuaFaceSystem/reframework/data/LUAFaceSystem/probe_report.json
+LuaFaceSystem/reframework/data/LUAFaceSystem_face_config.json
+LuaFaceSystem/reframework/data/LUAFaceSystem_probe_report.json
+
+# 日志
+*.log

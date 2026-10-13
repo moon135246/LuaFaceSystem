@@ -1,0 +1,18 @@
+{
+    "_note": "target_match: 'auto' 自动选脸骨最多的装备部件 | joints: expr(50) | all(54)",
+    "_note2": "scale_* 幅度倍率，0.2 一档（默认 2.0）。hide_* 材质级隐藏。log_stats=每5秒开销统计（排错完可关）。debug_structure=结构诊断（排错用，平时关）。",
+    "config_version": 18,
+    "debug_structure": false,
+    "hide_face": false,
+    "hide_hair": false,
+    "joints": "expr",
+    "log_stats": true,
+    "rescan_interval": 60,
+    "scale_blink": 2.0,
+    "scale_brow": 2.0,
+    "scale_expr": 2.0,
+    "target_match": "auto",
+    "write_every_frame": true,
+    "write_pos_delta": true,
+    "write_rotation": false
+}
